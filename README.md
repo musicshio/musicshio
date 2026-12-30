@@ -1,92 +1,195 @@
-![github-header](https://github.com/user-attachments/assets/59965c3d-b55d-491e-88c8-8afb7d1ab43a)
-
-# :wave: About Me
-
-Hi, I'm shio.
-
-- **Full-Stack Engineering**: Backend, frontend, and mobile app development.
-- **Design**: Web, graphic, and video content.
-- **Music Composition and Arrangement**
-
+<p><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/intro-pc-light.svg"><img
+    src="./assets/type/intro-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="shio. Engineering: CTO at Rakbil. Backend, frontend, mobile, infrastructure. Design: Logos, motion, and characters. Web and graphics. Music: Originals, remixes, a cappella. And a soft spot for music theory."></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/intro-pc-dark.svg"><img
+    src="./assets/type/intro-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="shio. Engineering: CTO at Rakbil. Backend, frontend, mobile, infrastructure. Design: Logos, motion, and characters. Web and graphics. Music: Originals, remixes, a cappella. And a soft spot for music theory."></picture></a><!--
+--><a href="https://x.com/music_shio#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-x-pc-light.svg"><img
+    src="./assets/type/sns-x-sp-light.svg" align="top" loading="lazy" width="11.67%"
+    alt="X"></picture></a><!--
+--><a href="https://x.com/music_shio#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-x-pc-dark.svg"><img
+    src="./assets/type/sns-x-sp-dark.svg" align="top" loading="lazy" width="11.67%"
+    alt="X"></picture></a><!--
+--><a href="https://www.youtube.com/@music_shio#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-youtube-pc-light.svg"><img
+    src="./assets/type/sns-youtube-sp-light.svg" align="top" loading="lazy" width="21.67%"
+    alt="YouTube"></picture></a><!--
+--><a href="https://www.youtube.com/@music_shio#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-youtube-pc-dark.svg"><img
+    src="./assets/type/sns-youtube-sp-dark.svg" align="top" loading="lazy" width="21.67%"
+    alt="YouTube"></picture></a><!--
+--><a href="https://www.instagram.com/music_shio/#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-instagram-pc-light.svg"><img
+    src="./assets/type/sns-instagram-sp-light.svg" align="top" loading="lazy" width="23.33%"
+    alt="Instagram"></picture></a><!--
+--><a href="https://www.instagram.com/music_shio/#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-instagram-pc-dark.svg"><img
+    src="./assets/type/sns-instagram-sp-dark.svg" align="top" loading="lazy" width="23.33%"
+    alt="Instagram"></picture></a><!--
+--><a href="https://www.facebook.com/musicshio#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-facebook-pc-light.svg"><img
+    src="./assets/type/sns-facebook-sp-light.svg" align="top" loading="lazy" width="23.33%"
+    alt="Facebook"></picture></a><!--
+--><a href="https://www.facebook.com/musicshio#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-facebook-pc-dark.svg"><img
+    src="./assets/type/sns-facebook-sp-dark.svg" align="top" loading="lazy" width="23.33%"
+    alt="Facebook"></picture></a><!--
+--><a href="https://rakbil.com/#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-rakbil-pc-light.svg"><img
+    src="./assets/type/sns-rakbil-sp-light.svg" align="top" loading="lazy" width="20%"
+    alt="Rakbil"></picture></a><!--
+--><a href="https://rakbil.com/#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/sns-rakbil-pc-dark.svg"><img
+    src="./assets/type/sns-rakbil-sp-dark.svg" align="top" loading="lazy" width="20%"
+    alt="Rakbil"></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/tech-pc-light.svg"><img
+    src="./assets/type/tech-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Tech Stack. Languages: TypeScript, GraphQL, Kotlin, Dart, Rust, Python. Frameworks &amp; Libraries: NestJS, Node.js, Prisma, Apollo, Next.js, Vercel, React, Flutter, Jest. Platforms &amp; Databases: AWS, Google Cloud, Firebase, MySQL, PostgreSQL, Docker, Kubernetes, Terraform, Linux, Ubuntu. Tools: Claude, GitHub, GitHub Actions. Design: Illustrator, Photoshop, Premiere Pro, After Effects, Blender, Figma."></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/tech-pc-dark.svg"><img
+    src="./assets/type/tech-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Tech Stack. Languages: TypeScript, GraphQL, Kotlin, Dart, Rust, Python. Frameworks &amp; Libraries: NestJS, Node.js, Prisma, Apollo, Next.js, Vercel, React, Flutter, Jest. Platforms &amp; Databases: AWS, Google Cloud, Firebase, MySQL, PostgreSQL, Docker, Kubernetes, Terraform, Linux, Ubuntu. Tools: Claude, GitHub, GitHub Actions. Design: Illustrator, Photoshop, Premiere Pro, After Effects, Blender, Figma."></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-hackathon-pc-light.svg"><img
+    src="./assets/type/g-hackathon-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Articles &amp; Videos: Hackathon"></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-hackathon-pc-dark.svg"><img
+    src="./assets/type/g-hackathon-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Articles &amp; Videos: Hackathon"></picture></a><!--
+--><a href="https://note.com/music_shio/n/n24d621d10eb5#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-hackday-2019-pc-light.svg"><img
+    src="./assets/type/a-hackday-2019-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Hack Dayで三冠するためにやったこと ——Yahoo! JAPAN Hack Day 2019 参加記"></picture></a><!--
+--><a href="https://note.com/music_shio/n/n24d621d10eb5#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-hackday-2019-pc-dark.svg"><img
+    src="./assets/type/a-hackday-2019-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Hack Dayで三冠するためにやったこと ——Yahoo! JAPAN Hack Day 2019 参加記"></picture></a><!--
+--><a href="https://note.com/music_shio/n/n4d7fee947d2f#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-hackday-2021-pc-light.svg"><img
+    src="./assets/type/a-hackday-2021-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Hack Dayで三冠したチームがもう一度四冠するまでにやったこと ——Yahoo! JAPAN Hack Day 2021 参加記"></picture></a><!--
+--><a href="https://note.com/music_shio/n/n4d7fee947d2f#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-hackday-2021-pc-dark.svg"><img
+    src="./assets/type/a-hackday-2021-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Hack Dayで三冠したチームがもう一度四冠するまでにやったこと ——Yahoo! JAPAN Hack Day 2021 参加記"></picture></a><!--
+--><a href="https://note.com/music_shio/n/nee548f748eb3#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-digital-hackday-2021-pc-light.svg"><img
+    src="./assets/type/a-digital-hackday-2021-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Hack Dayで三冠→四冠したチームがもう一度優勝はできなかった ——Digital Hack Day 2021 参加記"></picture></a><!--
+--><a href="https://note.com/music_shio/n/nee548f748eb3#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-digital-hackday-2021-pc-dark.svg"><img
+    src="./assets/type/a-digital-hackday-2021-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Hack Dayで三冠→四冠したチームがもう一度優勝はできなかった ——Digital Hack Day 2021 参加記"></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-tech-pc-light.svg"><img
+    src="./assets/type/g-tech-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Tech"></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-tech-pc-dark.svg"><img
+    src="./assets/type/g-tech-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Tech"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/5de4f35b726f0f#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-stamina-taro-pc-light.svg"><img
+    src="./assets/type/a-stamina-taro-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="すたみな太郎に行きたくなった時のために"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/5de4f35b726f0f#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-stamina-taro-pc-dark.svg"><img
+    src="./assets/type/a-stamina-taro-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="すたみな太郎に行きたくなった時のために"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/f2fb2e60e1ba15#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-gke-cloud-sql-pc-light.svg"><img
+    src="./assets/type/a-gke-cloud-sql-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="GKEからCloud SQLに接続"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/f2fb2e60e1ba15#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-gke-cloud-sql-pc-dark.svg"><img
+    src="./assets/type/a-gke-cloud-sql-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="GKEからCloud SQLに接続"></picture></a><!--
+--><a href="https://qiita.com/music_shio/items/8db4a047f3e62ab0ca07#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-homography-pc-light.svg"><img
+    src="./assets/type/a-homography-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="射影変換って結局なにすればええんや"></picture></a><!--
+--><a href="https://qiita.com/music_shio/items/8db4a047f3e62ab0ca07#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-homography-pc-dark.svg"><img
+    src="./assets/type/a-homography-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="射影変換って結局なにすればええんや"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/ddc46e0bb7bce0#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-firestore-crud-pc-light.svg"><img
+    src="./assets/type/a-firestore-crud-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Firestore Node.js SDKのCRUDをWrapして安全にする"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/ddc46e0bb7bce0#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-firestore-crud-pc-dark.svg"><img
+    src="./assets/type/a-firestore-crud-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Firestore Node.js SDKのCRUDをWrapして安全にする"></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-music-theory-pc-light.svg"><img
+    src="./assets/type/g-music-theory-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Music Theory"></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-music-theory-pc-dark.svg"><img
+    src="./assets/type/g-music-theory-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Music Theory"></picture></a><!--
+--><a href="https://youtu.be/aqEWus3q_mU#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-utonality-pc-light.svg"><img
+    src="./assets/type/a-utonality-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="UtonalityとNegative Harmonyに見る下方倍音領域のクオリア"></picture></a><!--
+--><a href="https://youtu.be/aqEWus3q_mU#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-utonality-pc-dark.svg"><img
+    src="./assets/type/a-utonality-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="UtonalityとNegative Harmonyに見る下方倍音領域のクオリア"></picture></a><!--
+--><a href="https://youtu.be/29T9H3LyvFo#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-xenrhythmic-pc-light.svg"><img
+    src="./assets/type/a-xenrhythmic-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="フレージング&amp;ポリリズムの視点で考えるXenrhythmicなグルーヴ分析"></picture></a><!--
+--><a href="https://youtu.be/29T9H3LyvFo#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-xenrhythmic-pc-dark.svg"><img
+    src="./assets/type/a-xenrhythmic-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="フレージング&amp;ポリリズムの視点で考えるXenrhythmicなグルーヴ分析"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/79f86f0c9c8e34#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-harmonic-entropy-pc-light.svg"><img
+    src="./assets/type/a-harmonic-entropy-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="DyadにおけるHarmonic Entropy"></picture></a><!--
+--><a href="https://zenn.dev/music_shio/articles/79f86f0c9c8e34#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-harmonic-entropy-pc-dark.svg"><img
+    src="./assets/type/a-harmonic-entropy-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="DyadにおけるHarmonic Entropy"></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-speculative-realism-pc-light.svg"><img
+    src="./assets/type/g-speculative-realism-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="Speculative Realism"></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/g-speculative-realism-pc-dark.svg"><img
+    src="./assets/type/g-speculative-realism-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="Speculative Realism"></picture></a><!--
+--><a href="https://note.com/music_shio/n/nbd65ed983b10#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-wrist-cut-pc-light.svg"><img
+    src="./assets/type/a-wrist-cut-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="精神的リストカットと緩やかな自殺"></picture></a><!--
+--><a href="https://note.com/music_shio/n/nbd65ed983b10#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-wrist-cut-pc-dark.svg"><img
+    src="./assets/type/a-wrist-cut-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="精神的リストカットと緩やかな自殺"></picture></a><!--
+--><a href="https://note.com/music_shio/n/ne77c48c6f2d0#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-kotatsu-pc-light.svg"><img
+    src="./assets/type/a-kotatsu-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="炬燵、贖宥、猫とパンダ、ナンセンス文学、（父性）"></picture></a><!--
+--><a href="https://note.com/music_shio/n/ne77c48c6f2d0#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/a-kotatsu-pc-dark.svg"><img
+    src="./assets/type/a-kotatsu-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="炬燵、贖宥、猫とパンダ、ナンセンス文学、（父性）"></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/stats-pc-light.svg"><img
+    src="./assets/type/stats-sp-light.svg" align="top" loading="lazy" width="100%"
+    alt="GitHub Stats"></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="./assets/type/stats-pc-dark.svg"><img
+    src="./assets/type/stats-sp-dark.svg" align="top" loading="lazy" width="100%"
+    alt="GitHub Stats"></picture></a></p>
 
 ![shio's GitHub stats](https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&count_private=true&theme=dark&show_icons=true)
-
-
-## :technologist: Tech Stack
-
-### Programing language
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,graphql,kotlin,dart,rust,py" />
-  </a>
-</p>
-
-### Frameworks and Library
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nestjs,nodejs,prisma,apollo,nextjs,vercel,react,flutter,jest,yarn" />
-  </a>
-</p>
-
-### Platform, DB, and Environments
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,mysql,postgres,docker,kubernetes,linux,ubuntu" />
-  </a>
-</p>
-
-### Dev tools
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,webstorm,idea,clion,pycharm,androidstudio,vscode" />
-  </a>
-</p>
-
-### Design
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ai,ps,pr,ae,blender,figma" />
-  </a>
-</p>
-
-
-## :spiral_notepad: Articles
-
-### Hackathon
-- [Hack Dayで三冠するためにやったこと ——Yahoo! JAPAN Hack Day 2019 参加記](https://note.com/music_shio/n/n24d621d10eb5)
-- [Hack Dayで三冠したチームがもう一度四冠するまでにやったこと ——Yahoo! JAPAN Hack Day 2021 参加記](https://note.com/music_shio/n/n4d7fee947d2f)
-- [Hack Dayで三冠→四冠したチームがもう一度優勝はできなかった ——Digital Hack Day 2021 参加記](https://note.com/music_shio/n/nee548f748eb3)
-
-### Speculative realism
-- [精神的リストカットと緩やかな自殺](https://note.com/music_shio/n/nbd65ed983b10)   
-- [炬燵、贖宥、猫とパンダ、ナンセンス文学、(父性)](https://note.com/music_shio/n/ne77c48c6f2d0)
-
-### Tech
-- [すたみな太郎に行きたくなった時のために](https://zenn.dev/music_shio/articles/5de4f35b726f0f)
-- [GKEからCloud SQLに接続](https://zenn.dev/music_shio/articles/f2fb2e60e1ba15)
-- [射影変換って結局なにすればええんや](https://qiita.com/music_shio/items/8db4a047f3e62ab0ca07)
-- [Firestore Node.js SDKのCRUDをWrapして安全にする](https://zenn.dev/music_shio/articles/ddc46e0bb7bce0)
-
-### Music Theory
-- [UtonalityとNegative Harmonyに見る下方倍音領域のクオリア](https://youtu.be/aqEWus3q_mU)
-- [フレージング&ポリリズムの視点で考えるXenrhythmicなグルーヴ分析](https://youtu.be/29T9H3LyvFo)
-- [DyadにおけるHarmonic Entropy](https://zenn.dev/music_shio/articles/79f86f0c9c8e34)
-
-### Social Media
-<div align="left">
-  <a href="https://x.com/music_shio" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="https://www.youtube.com/@music_shio" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  </a>
-  <a href="https://www.facebook.com/music.shio/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="52" height="40" alt="facebook logo"  />
-  </a>
-  <a href="https://www.instagram.com/music_shio/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-</div>
