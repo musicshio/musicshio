@@ -198,10 +198,11 @@ class Layout:
         for mode, (ink, page) in MODES.items():
             for name, x, y, w, h, body in self.slices:
                 back = fog.slice(x, y, w, h, ink, 0.065 if mode == "dark" else 0.05)
-                (OUT / f"{name}-{self.name}-{mode}.svg").write_text(
-                    f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
-                    f'fill="{ink}"><path fill="{page}" d="M0 0H{w}V{h}H0z"/>{back}'
-                    f'<g transform="translate({self.pad})">{body}</g></svg>\n')
+                for suffix, layer in (("", back), ("-still", "")):  # still: for reduced motion
+                    (OUT / f"{name}-{self.name}-{mode}{suffix}.svg").write_text(
+                        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
+                        f'fill="{ink}"><path fill="{page}" d="M0 0H{w}V{h}H0z"/>{layer}'
+                        f'<g transform="translate({self.pad})">{body}</g></svg>\n')
 
 
 def icon_row(icons, x, y, size, room):
@@ -284,12 +285,14 @@ def picture(name, alt, share=100, url=""):
     # GitHub's stylesheet hides links ending in these fragments according to the theme
     # the reader picked. <picture> with prefers-color-scheme needs GitHub's script to
     # follow that setting, and it did not on iPhone, so <picture> only picks the layout.
-    out = []
+    out, wide, still = [], "(min-width: 600px)", "(prefers-reduced-motion: reduce)"
     for mode in MODES:
         f = f"./assets/type/{name}"
         out.append(f'<a href="{url}#gh-{mode}-mode-only"><picture><source\n'
-                   f'    media="(min-width: 600px)" srcset="{f}-pc-{mode}.svg"><img\n'
-                   f'    src="{f}-sp-{mode}.svg" align="top" loading="lazy" width="{share:.4g}%"\n'
+                   f'    media="{still} and {wide}" srcset="{f}-pc-{mode}-still.svg"><source\n'
+                   f'    media="{still}" srcset="{f}-sp-{mode}-still.svg"><source\n'
+                   f'    media="{wide}" srcset="{f}-pc-{mode}.svg"><img\n'
+                   f'    src="{f}-sp-{mode}.svg" align="top" width="{share:.4g}%"\n'
                    f'    alt="{html.escape(alt)}"></picture></a>')
     return "<!--\n-->".join(out)
 
