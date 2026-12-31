@@ -269,7 +269,7 @@ def build(L):
             lines = text.split("|") if sp else [text.replace("|", "")]
             items, y = [], title * 1.35
             for line in lines:
-                items.append((line, 0, y, title, 400, sp))
+                items.append((line, 0, y, title, 400, True))
                 y += title * 1.7
             if rest:
                 y -= title * 0.3
