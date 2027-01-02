@@ -286,6 +286,12 @@
     media="(prefers-reduced-motion: reduce)" srcset="./assets/type/stats-sp-dark-still.svg"><source
     media="(min-width: 600px)" srcset="./assets/type/stats-pc-dark.svg"><img
     src="./assets/type/stats-sp-dark.svg" align="top" width="100%"
-    alt="GitHub Stats"></picture></a></p>
-
-![shio's GitHub stats](https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&count_private=true&theme=dark&show_icons=true)
+    alt="GitHub Stats"></picture></a><!--
+--><a href="#gh-light-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&amp;theme=light&amp;layout=pc"><img
+    src="https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&amp;theme=light&amp;layout=sp" align="top" width="100%"
+    alt="shio's GitHub stats"></picture></a><!--
+--><a href="#gh-dark-mode-only"><picture><source
+    media="(min-width: 600px)" srcset="https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&amp;theme=dark&amp;layout=pc"><img
+    src="https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&amp;theme=dark&amp;layout=sp" align="top" width="100%"
+    alt="shio's GitHub stats"></picture></a></p>

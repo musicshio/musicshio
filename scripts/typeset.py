@@ -297,6 +297,18 @@ def picture(name, alt, share=100, url=""):
     return "<!--\n-->".join(out)
 
 
+def stats_card():
+    # Live numbers, drawn in the same type by https://github.com/musicshio/readme-stats
+    out = []
+    for mode in MODES:
+        url = f"https://readme-stats-seven-iota.vercel.app/api/?username=musicshio&amp;theme={mode}"
+        out.append(f'<a href="#gh-{mode}-mode-only"><picture><source\n'
+                   f'    media="(min-width: 600px)" srcset="{url}&amp;layout=pc"><img\n'
+                   f'    src="{url}&amp;layout=sp" align="top" width="100%"\n'
+                   f'    alt="shio\'s GitHub stats"></picture></a>')
+    return "<!--\n-->".join(out)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.svg"):
@@ -319,10 +331,9 @@ def main():
             alt = text.replace("|", "") + (f" ——{rest[0]}" if rest else "")
             out.append(picture("a-" + name, alt, url=url))
     out.append(picture("stats", "GitHub Stats"))
+    out.append(stats_card())
     (ROOT / "README.md").write_text(
-        "<p><!--\n-->" + "<!--\n-->".join(out) + "</p>\n\n"
-        "![shio's GitHub stats](https://readme-stats-seven-iota.vercel.app/api/?username=musicshio"
-        "&count_private=true&theme=dark&show_icons=true)\n")
+        "<p><!--\n-->" + "<!--\n-->".join(out) + "</p>\n")
 
 
 main()
