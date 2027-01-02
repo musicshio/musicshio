@@ -1,8 +1,8 @@
-"""Typeset the profile README as outlined SVGs and write README.md.
+"""Typeset the profile README as outlined SVGs and write README.md and README-text.md.
 
 The page is one poster cut into full-width slices that touch each other, so each
 title can be its own link while the fog runs behind all of them. Every slice comes
-in a wide and a phone layout, each in black and white.
+in a wide, a middle and a phone layout, each in black and white.
 
 Setup:  pip install fonttools brotli uharfbuzz numpy pillow
         npm i @fontsource/jost @fontsource/shippori-antique
@@ -172,7 +172,6 @@ class Layout:
 
     def __init__(self, name, width):
         self.name, self.w, self.cell = name, width, width // COLUMNS
-        self.sp = name == "sp"
         self.pad = 2 * self.cell  # keeps text off the edge of the painted page
         self.y, self.slices = 0, []
 
@@ -219,10 +218,12 @@ def slug(s):
 
 
 def build(L):
-    sp = L.sp
+    def pick(pc, md, sp):
+        return {"pc": pc, "md": md, "sp": sp}[L.name]
+
     # Intro
-    items = [("shio", 0, 104 if sp else 142, 104 if sp else 136, 500, False)]
-    y, size, col = (156, 14, 82) if sp else (226, 22, 176)
+    items = [("shio", 0, pick(142, 120, 104), pick(136, 118, 104), 500, False)]
+    y, size, col = pick((226, 22, 176), (188, 18, 124), (156, 14, 82))
     for a, b, c in INTRO:
         items += [(a, 0, y, size, 500, False), (b, col, y, size, 400, False),
                   (c, col, y + size * 1.4, size, 400, False)]
@@ -232,12 +233,12 @@ def build(L):
     x = 0
     for (t, _), n in zip(SOCIAL, SNS_COLUMNS):
         w = n * L.cell
-        L.add("sns-" + slug(t), 48 if sp else 56, [(t, 0, 27 if sp else 30, 14.5 if sp else 20, 500, True)],
+        L.add("sns-" + slug(t), pick(56, 54, 48), [(t, 0, pick(30, 29, 27), pick(20, 17, 14.5), 500, True)],
               x=x, w=w, advance=False)
         x += w
     L.y += L.slices[-1][4]
     # Tech stack
-    big, small, icon = (32, 15, 36) if sp else (40, 17, 40)
+    big, small, icon = pick((40, 17, 40), (36, 16, 40), (32, 15, 36))
     y = big * 1.7
     items, images = [("Tech Stack", 0, y, big, 500, False)], []
     y += big * 0.55
@@ -256,7 +257,7 @@ def build(L):
         y += used + small * 0.7
     L.add("tech", y, items, images)
     # Articles
-    title, note, sub = (17, 13, 19) if sp else (18, 15, 21)
+    title, note, sub = pick((18, 15, 21), (17, 14.5, 20), (17, 13, 19))
     for i, (t, links) in enumerate(ARTICLES):
         items, y = [], 0
         if i == 0:
@@ -266,7 +267,9 @@ def build(L):
         items.append((t, 0, y, sub, 500, False))
         L.add("g-" + slug(t), y + sub * 0.5, items)
         for name, _, text, *rest in links:
-            lines = text.split("|") if sp else [text.replace("|", "")]
+            lines = [text.replace("|", "")]
+            if draw(lines[0], 0, 0, title, 400, 0.005)[1] + 2 * L.pad > L.w:
+                lines = text.split("|")
             items, y = [], title * 1.35
             for line in lines:
                 items.append((line, 0, y, title, 400, True))
@@ -281,20 +284,47 @@ def build(L):
     L.write()
 
 
+# Which layout a window gets. GitHub puts the profile sidebar beside the README from
+# 768px up, so the column narrows there (767px: 685, 768px: 398, 820px: 450, 1100px: 666)
+# and the phone layout comes back. Anything no range matches gets the phone layout.
+WIDTHS = {
+    "pc": ["(min-width: 1100px)"],
+    "md": ["(min-width: 540px) and (max-width: 767px)", "(min-width: 820px) and (max-width: 1099px)"],
+}
+
+
 def picture(name, alt, share=100, url=""):
     # GitHub's stylesheet hides links ending in these fragments according to the theme
     # the reader picked. <picture> with prefers-color-scheme needs GitHub's script to
     # follow that setting, and it did not on iPhone, so <picture> only picks the layout.
-    out, wide, still = [], "(min-width: 600px)", "(prefers-reduced-motion: reduce)"
+    out, still = [], "(prefers-reduced-motion: reduce)"
     for mode in MODES:
         f = f"./assets/type/{name}"
-        out.append(f'<a href="{url}#gh-{mode}-mode-only"><picture><source\n'
-                   f'    media="{still} and {wide}" srcset="{f}-pc-{mode}-still.svg"><source\n'
-                   f'    media="{still}" srcset="{f}-sp-{mode}-still.svg"><source\n'
-                   f'    media="{wide}" srcset="{f}-pc-{mode}.svg"><img\n'
-                   f'    src="{f}-sp-{mode}.svg" align="top" width="{share:.4g}%"\n'
+        sources = [(", ".join(f"{still} and {m}" for m in media), f"{f}-{layout}-{mode}-still.svg")
+                   for layout, media in WIDTHS.items()]
+        sources.append((still, f"{f}-sp-{mode}-still.svg"))
+        sources += [(", ".join(media), f"{f}-{layout}-{mode}.svg") for layout, media in WIDTHS.items()]
+        out.append(f'<a href="{url}#gh-{mode}-mode-only"><picture>'
+                   + "".join(f'<source\n    media="{media}" srcset="{src}">' for media, src in sources)
+                   + f'<img\n    src="{f}-sp-{mode}.svg" align="top" width="{share:.4g}%"\n'
                    f'    alt="{html.escape(alt)}"></picture></a>')
     return "<!--\n-->".join(out)
+
+
+def text_readme():
+    """The same content without images, from the same data."""
+    out = ["<!-- Generated by scripts/typeset.py. Do not edit. -->",
+           "> Text version of [README.md](README.md).", "# shio",
+           "\n".join(f"- **{a}**: {b} {c}" for a, b, c in INTRO),
+           " · ".join(f"[{t}]({url})" for t, url in SOCIAL),
+           "## Tech Stack",
+           "\n".join(f"- **{t}**: {'Claude, ' if t == 'Tools' else ''}{names}" for t, _, names in ICONS),
+           "## Articles & Videos"]
+    for t, links in ARTICLES:
+        out += [f"### {t}", "\n".join(
+            f"- [{text.replace('|', '')}]({url})" + (f" — {rest[0]}" if rest else "")
+            for _, url, text, *rest in links)]
+    return "\n\n".join(out) + "\n"
 
 
 def main():
@@ -304,6 +334,7 @@ def main():
     for _, icons, _ in ICONS:
         ICON_FILES[icons] = fetch_icons(icons)
     build(Layout("pc", 840))
+    build(Layout("md", 540))
     build(Layout("sp", 360))
 
     # Whitespace between the slices would open gaps in the poster, so lines only
@@ -323,6 +354,7 @@ def main():
         "<p><!--\n-->" + "<!--\n-->".join(out) + "</p>\n\n"
         "![shio's GitHub stats](https://readme-stats-seven-iota.vercel.app/api/?username=musicshio"
         "&count_private=true&theme=dark&show_icons=true)\n")
+    (ROOT / "README-text.md").write_text(text_readme())
 
 
 main()
